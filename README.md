@@ -50,7 +50,7 @@ python synthesis.py --backgrounds ./backgrounds \
 
 | Background | Object | Synthesis |
 | :---: | :---: | :---: |
-| ![](./sample/backgrounds/background-0.jpg) | ![](./sample/objects/vanamo/vanamo-0.png) | ![](./sample/synthesis/images/4b09b7ae-3290-45d7-afef-82a7c5cef26d.jpg) |
+| ![](./sample/backgrounds/background-0.jpg) | ![](./sample/objects/vna/vanamo-0.png) | ![](./sample/synthesis/images/4b09b7ae-3290-45d7-afef-82a7c5cef26d.jpg) |
 
 ## Support synthesis methods
 
