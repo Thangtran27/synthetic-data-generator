@@ -1,0 +1,13 @@
+__pycache__/
+
+*.egg-info
+
+backgrounds/
+synthesis/
+synthesis-vna/
+vna-full/
+*.ipynb
+
+setup.py
+
+!sample/*
